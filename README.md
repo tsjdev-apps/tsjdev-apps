@@ -45,11 +45,11 @@ I love creating **open-source packages**, writing **technical articles**, and ex
 ## 📝 Neueste Blog-Beiträge (Deutsch)
 
 <!-- WORDPRESS-BLOG-POST-LIST:START -->
+- [Erste Schritte mit Maestro UI-Tests für .NET MAUI](https://www.tsjdev-apps.de/erste-schritte-mit-maestro-ui-tests-fuer-dotnet-maui/)
+- [Deine nächste Präsentation könnte ein Git-Repository sein](https://www.tsjdev-apps.de/deine-naechste-praesentation-koennte-ein-git-repository-sein/)
 - [TSJDEV Apps Podcast: kurze Episoden, große Entwicklerideen](https://www.tsjdev-apps.de/tsjdev-apps-podcast/)
 - [.NET MAUI und ASP.NET Core mit Aspire verbinden](https://www.tsjdev-apps.de/maui-und-aspire/)
 - [Von Commit zu MSIX: .NET MAUI Windows Builds mit GitHub Actions automatisieren](https://www.tsjdev-apps.de/von-commit-zu-msix/)
-- [Von Commit zu IPA: .NET MAUI iOS Builds mit GitHub Actions automatisieren](https://www.tsjdev-apps.de/von-commit-zu-ipa/)
-- [Zwei Tage Köln: Microsoft Frontier Tour und .NET MAUI Day](https://www.tsjdev-apps.de/microsoft-frontier-tour-dotnet-maui-day/)
 <!-- WORDPRESS-BLOG-POST-LIST:END -->
 
 ## 📦 My NuGet Packages (A–Z)
