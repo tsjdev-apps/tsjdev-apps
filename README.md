@@ -25,11 +25,11 @@ I love creating **open-source packages**, writing **technical articles**, and ex
 ## 🎙️ The TSJDEV Apps Podcast (English)
 
 <!-- PODCAST-LIST:START -->
+- [E013: Compare AI Models Side by Side with Blazor Server](https://www.tsjdev-apps-podcast.com/e013/)
 - [E012: Run AI Models Locally with Ollama](https://www.tsjdev-apps-podcast.com/e012/)
 - [E011: Your Next Presentation Could Be a Git Repository](https://www.tsjdev-apps-podcast.com/e011/)
 - [E010: Are Your NuGet Packages Vulnerable?](https://www.tsjdev-apps-podcast.com/e010/)
 - [E009: Windows MSIX Packaging Made Simple](https://www.tsjdev-apps-podcast.com/e009/)
-- [E008: From Commit to IPA with GitHub Actions](https://www.tsjdev-apps-podcast.com/e008/)
 <!-- PODCAST-LIST:END -->
 
 ## 📝 Latest Medium Posts (English)
