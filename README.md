@@ -45,11 +45,11 @@ I love creating **open-source packages**, writing **technical articles**, and ex
 ## 📝 Neueste Blog-Beiträge (Deutsch)
 
 <!-- WORDPRESS-BLOG-POST-LIST:START -->
+- [Image Generation Comparison: Ein Prompt, viele Bildmodelle](https://www.tsjdev-apps.de/image-generation-comparison-mehrere-ki-bildmodelle-vergleichen/)
 - [Maestro-UI-Tests für Android und iOS mit GitHub Actions ausführen](https://www.tsjdev-apps.de/maestro-ui-tests-android-ios-github-actions/)
 - [Erste Schritte mit Maestro UI-Tests für .NET MAUI](https://www.tsjdev-apps.de/erste-schritte-mit-maestro-ui-tests-fuer-dotnet-maui/)
 - [Deine nächste Präsentation könnte ein Git-Repository sein](https://www.tsjdev-apps.de/deine-naechste-praesentation-koennte-ein-git-repository-sein/)
 - [TSJDEV Apps Podcast: kurze Episoden, große Entwicklerideen](https://www.tsjdev-apps.de/tsjdev-apps-podcast/)
-- [.NET MAUI und ASP.NET Core mit Aspire verbinden](https://www.tsjdev-apps.de/maui-und-aspire/)
 <!-- WORDPRESS-BLOG-POST-LIST:END -->
 
 ## 📦 My NuGet Packages (A–Z)
