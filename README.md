@@ -25,11 +25,11 @@ I love creating **open-source packages**, writing **technical articles**, and ex
 ## 🎙️ The TSJDEV Apps Podcast (English)
 
 <!-- PODCAST-LIST:START -->
+- [E018: Simplify .NET Configuration with DotNetEnv](https://www.tsjdev-apps-podcast.com/e018/)
 - [E017: TOON vs JSON: Can You Save AI Tokens?](https://www.tsjdev-apps-podcast.com/e017/)
 - [E016: Why Do AI Models Hallucinate?](https://www.tsjdev-apps-podcast.com/e016/)
 - [E015: One AI Agent or Many?](https://www.tsjdev-apps-podcast.com/e015/)
 - [E014: Generate AI Images with .NET](https://www.tsjdev-apps-podcast.com/e014/)
-- [E013: Compare AI Models Side by Side with Blazor Server](https://www.tsjdev-apps-podcast.com/e013/)
 <!-- PODCAST-LIST:END -->
 
 ## 📝 Latest Medium Posts (English)
